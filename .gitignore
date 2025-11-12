@@ -1,0 +1,15 @@
+# dependencies
+node_modules/
+# builds
+dist/
+build/
+# env & local settings
+.env
+.env.*
+*.local
+# logs
+npm-debug.log*
+yarn-debug.log*
+# misc
+.DS_Store
+coverage/
